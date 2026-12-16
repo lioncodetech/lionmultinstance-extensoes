@@ -41,9 +41,9 @@
         "poke.idleworld.online"
       ],
       "codigo": "https://github.com/lioncodetech/pokeidleworld-qualidade-de-vida",
-      "versao": "1.8.6",
-      "pacote": "https://github.com/lioncodetech/pokeidleworld-qualidade-de-vida/releases/download/v1.8.6/pokeidleworld-qualidade-de-vida-1.8.6.zip",
-      "sha256": "8a89e072430077138ded269632b28150810c161113613500a4ca96f68ab44ff9"
+      "versao": "1.8.7",
+      "pacote": "https://github.com/lioncodetech/pokeidleworld-qualidade-de-vida/releases/download/v1.8.7/pokeidleworld-qualidade-de-vida-1.8.7.zip",
+      "sha256": "dbce735fb1aaf7282affc485b3e18d67456f7be9018a7feeb96a8868db438215"
     },
     {
       "id": "leveling-idle-qualidade-de-vida",
