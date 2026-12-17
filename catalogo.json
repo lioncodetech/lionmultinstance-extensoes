@@ -31,6 +31,20 @@
       "sha256": "0d4d0e0fa7320ec94d46c1d026bcdf3beac779d2a94164f7da5c4b7e877b3ebf"
     },
     {
+      "id": "geral-recarregar",
+      "jogo": "Geral",
+      "nome": "Geral — recarregar sozinho",
+      "resumo": "Dá F5 na página num intervalo sorteado entre o mínimo e o máximo de minutos que você escolher (de 25 a 35, por exemplo), em qualquer site. Iniciar, Pausar/Despausar e Parar num painel flutuante que minimiza numa pílula com a contagem. A pausa guarda quanto faltava e sobrevive ao F5. Ao carregar, o prazo é sorteado de novo a partir dali, então nunca entra em laço de recargas; com a janela à vista e alguém mexendo, adia um minuto. Cada janela tem o seu relógio. Feita para devolver a memória que páginas de jogo acumulam com o tempo. Não conversa com as automações de outras extensões: num jogo, o F5 pode cair no meio de uma ação.",
+      "atalho": "painel no canto",
+      "sites": [
+        "qualquer site"
+      ],
+      "codigo": "https://github.com/lioncodetech/geral-recarregar",
+      "versao": "1.0.0",
+      "pacote": "https://github.com/lioncodetech/geral-recarregar/releases/download/v1.0.0/geral-recarregar-1.0.0.zip",
+      "sha256": "40f5e1be1836b1bbfe10553b12a02e4198e991223f7b5ce2214db86e5064faec"
+    },
+    {
       "id": "pokeidleworld-qualidade-de-vida",
       "jogo": "Poke Idle World",
       "nome": "Poke Idle World — qualidade de vida",
