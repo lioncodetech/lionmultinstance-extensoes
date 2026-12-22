@@ -73,6 +73,21 @@
       "versao": "0.25.0",
       "pacote": "https://github.com/lioncodetech/leveling-idle-qualidade-de-vida/releases/download/v0.25.0/leveling-idle-qualidade-de-vida-0.25.0.zip",
       "sha256": "c89c033b295f0af01193b09c023f8287ddf0a8b9035fbbd1f909e7949b22dfdc"
+    },
+    {
+      "id": "oneidlepiece-qualidade-de-vida",
+      "jogo": "One Idle Piece",
+      "nome": "One Idle Piece — Provisões",
+      "resumo": "Reponha curas, frascos e revives no Mercador Bartolo. No painel Provisões, escolha os itens e defina o mínimo e a meta de estoque de cada um. A extensão usa apenas berries, confere o preço e aguarda a confirmação de cada compra. Começa pausada e pode monitorar em segundo plano com Automações recolhido.",
+      "aviso": "As compras se repetem enquanto o monitor estiver ativo, sem limite total de gastos. Acompanhe a primeira reposição. Confira se as regras do jogo permitem automação.",
+      "atalho": "Painel Provisões",
+      "sites": [
+        "oneidlepiece.com"
+      ],
+      "codigo": "https://github.com/lioncodetech/oneidlepiece-qualidade-de-vida",
+      "versao": "1.1.0",
+      "pacote": "https://github.com/lioncodetech/oneidlepiece-qualidade-de-vida/releases/download/v1.1.0/oneidlepiece-qualidade-de-vida-1.1.0.zip",
+      "sha256": "0c5ca180708f1e562adcab44aa9ca515d8351c83c18d644a20c852387445ff9b"
     }
   ]
 }

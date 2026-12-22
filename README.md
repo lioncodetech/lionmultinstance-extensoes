@@ -10,9 +10,7 @@ para o pacote publicado e para a soma SHA-256 desse pacote.
 Extensão tem acesso total à página do jogo. A única garantia real de que ela não rouba nada é você
 poder ler o código — e são arquivos pequenos, de algumas dezenas de linhas.
 
-Por isso cada extensão tem o seu próprio repositório público, o pacote é gerado a partir dele por
-uma automação que só roda em tag, e a soma de verificação é publicada junto. O app confere essa
-soma antes de instalar: se o arquivo baixado não for exatamente o publicado, a instalação para.
+Cada extensão tem seu próprio repositório público. A release de cada versão reúne o pacote e a soma de verificação. O app confere essa soma antes de instalar e cancela a instalação se o arquivo estiver diferente.
 
 ## Conferir antes de publicar
 
@@ -32,9 +30,7 @@ era conferir antes do push — e a conferência feita à mão tinha olhado para 
 para o texto, tudo menos o único campo que o app realmente usa.
 
 Por isso ele também prende os três campos um ao outro: a URL tem de apontar para a tag `v<versao>`
-e terminar em `<id>-<versao>.zip`. Isso fecha a corrente até o conteúdo do pacote, porque a
-automação de cada repositório de extensão recusa publicar uma tag cuja versão não seja a do
-`manifest.json` dela — então `versao` daqui é a tag da URL, que é a versão de dentro do pacote.
+e terminar em `<id>-<versao>.zip`. Isso fecha a corrente até o conteúdo do pacote, porque a versão do `manifest.json` dentro do ZIP também deve coincidir com a tag e o campo `versao` do catálogo. Para Provisões 1.1.0, essa conferência foi feita com o instalador do LionMultInstance antes de incluir a extensão na loja.
 
 ## Quem publica
 
@@ -55,6 +51,7 @@ pelo menu de extensões da janela. O catálogo existe só para poupar esse traba
 | Geral — recarregar sozinho | F5 num intervalo sorteado em qualquer site, com Iniciar, Pausar e Parar | [repositório](https://github.com/lioncodetech/geral-recarregar) |
 | Poke Idle World — qualidade de vida | Captura automática, loja, caçadas, times, escada de níveis, arrumar os painéis e parar o gráfico, com menu `Alt+Q` | [repositório](https://github.com/lioncodetech/pokeidleworld-qualidade-de-vida) |
 | Leveling Idle — qualidade de vida | Modo leve, caçadas, poções, mochila, party, rotinas e fadiga, com menu `Alt+Q` | [repositório](https://github.com/lioncodetech/leveling-idle-qualidade-de-vida) |
+| One Idle Piece — Provisões | Reposição de curas, frascos e revives em berries, com mínimo e meta por item | [repositório](https://github.com/lioncodetech/oneidlepiece-qualidade-de-vida) |
 
 ### As avulsas saíram da lista
 
