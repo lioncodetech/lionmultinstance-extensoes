@@ -78,16 +78,16 @@
       "id": "oneidlepiece-qualidade-de-vida",
       "jogo": "One Idle Piece",
       "nome": "One Idle Piece — Provisões",
-      "resumo": "Reponha curas, frascos e revives no Mercador Bartolo. No painel Provisões, escolha os itens e defina o mínimo e a meta de estoque de cada um. A extensão usa apenas berries, confere o preço e aguarda a confirmação de cada compra. Começa pausada e pode monitorar em segundo plano com Automações recolhido.",
-      "aviso": "As compras se repetem enquanto o monitor estiver ativo, sem limite total de gastos. Acompanhe a primeira reposição. Confira se as regras do jogo permitem automação.",
+      "resumo": "Reponha curas, frascos e revives em berries, com mínimo e meta por item. A reposição funciona em segundo plano com Automações recolhido. Na aba Altar do Moria, escolha o limite de estrelas e acompanhe a barra até 40.000 pontos. A extensão confere cada lote de até 50 piratas e aguarda a atualização do altar antes de continuar.",
+      "aviso": "O sacrifício é permanente e pode incluir raros de 4★. Trave os piratas que deseja guardar antes de autorizar cada execução. As compras podem se repetir sem limite total de gastos. Confira se as regras do jogo permitem automação.",
       "atalho": "Painel Provisões",
       "sites": [
         "oneidlepiece.com"
       ],
       "codigo": "https://github.com/lioncodetech/oneidlepiece-qualidade-de-vida",
-      "versao": "1.1.0",
-      "pacote": "https://github.com/lioncodetech/oneidlepiece-qualidade-de-vida/releases/download/v1.1.0/oneidlepiece-qualidade-de-vida-1.1.0.zip",
-      "sha256": "0c5ca180708f1e562adcab44aa9ca515d8351c83c18d644a20c852387445ff9b"
+      "versao": "1.2.0",
+      "pacote": "https://github.com/lioncodetech/oneidlepiece-qualidade-de-vida/releases/download/v1.2.0/oneidlepiece-qualidade-de-vida-1.2.0.zip",
+      "sha256": "51ea13d915e04663a2d902a543d2bee8b293684fa0adfe3a5a4132cd9ac7f73e"
     }
   ]
 }
