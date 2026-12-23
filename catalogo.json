@@ -78,16 +78,16 @@
       "id": "oneidlepiece-qualidade-de-vida",
       "jogo": "One Idle Piece",
       "nome": "One Idle Piece — Provisões",
-      "resumo": "Reponha curas, frascos e revives em berries, com mínimo e meta por item. A reposição funciona em segundo plano com Automações recolhido. Na aba Altar do Moria, escolha o limite de estrelas e acompanhe a barra até 40.000 pontos. A extensão confere cada lote de até 50 piratas e aguarda a atualização do altar antes de continuar.",
+      "resumo": "Reponha curas, frascos e revives em berries, com mínimo e meta por item. No Altar do Moria, escolha o limite de estrelas e acompanhe os lotes de até 50 piratas até chegar a 40.000 pontos. A reposição e o altar podem rodar em segundo plano com os painéis recolhidos. Mantenha o altar aberto no jogo. O painel compacto mostra a pontuação e permite parar os sacrifícios.",
       "aviso": "O sacrifício é permanente e pode incluir raros de 4★. Trave os piratas que deseja guardar antes de autorizar cada execução. As compras podem se repetir sem limite total de gastos. Confira se as regras do jogo permitem automação.",
       "atalho": "Painel Provisões",
       "sites": [
         "oneidlepiece.com"
       ],
       "codigo": "https://github.com/lioncodetech/oneidlepiece-qualidade-de-vida",
-      "versao": "1.2.0",
-      "pacote": "https://github.com/lioncodetech/oneidlepiece-qualidade-de-vida/releases/download/v1.2.0/oneidlepiece-qualidade-de-vida-1.2.0.zip",
-      "sha256": "51ea13d915e04663a2d902a543d2bee8b293684fa0adfe3a5a4132cd9ac7f73e"
+      "versao": "1.2.1",
+      "pacote": "https://github.com/lioncodetech/oneidlepiece-qualidade-de-vida/releases/download/v1.2.1/oneidlepiece-qualidade-de-vida-1.2.1.zip",
+      "sha256": "ce097d1a011e3dd6967377ba3ad555bccb531d59c39c20729ae685a1b5a73cc4"
     }
   ]
 }
